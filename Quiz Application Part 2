@@ -1,0 +1,30 @@
+score = 0
+
+print("===== QUIZ APPLICATION =====")
+
+# Question 1
+q1 = input("1. What is the capital of India?\nA. Mumbai\nB. Delhi\nC. Pune\nAnswer: ")
+if q1.upper() == "B":
+    print("Correct!")
+    score += 1
+else:
+    print("Wrong!")
+
+# Question 2
+q2 = input("\n2. Which language is used for Python programming?\nA. Java\nB. Python\nC. HTML\nAnswer: ")
+if q2.upper() == "B":
+    print("Correct!")
+    score += 1
+else:
+    print("Wrong!")
+
+# Question 3
+q3 = input("\n3. How many days are there in a week?\nA. 5\nB. 6\nC. 7\nAnswer: ")
+if q3.upper() == "C":
+    print("Correct!")
+    score += 1
+else:
+    print("Wrong!")
+
+print("\nQuiz Finished!")
+print("Your Score:", score, "/3")
